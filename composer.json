@@ -1,0 +1,12 @@
+{
+    "name": "dante/moldup",
+    "require": {
+        "endroid/qr-code": "^4.8"
+    },
+    "authors": [
+        {
+            "name": "Dante",
+            "email": "dante.corengia@gmail.com"
+        }
+    ]
+}
